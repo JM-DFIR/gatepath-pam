@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/venv/
+backend/__pycache__/
+
+# Build Output
+.next/
+out/
+build/
+dist/
+
+# Environment Variables (Secrets)
+.env
+.env.local
+*.log
+
+# System Files
+.DS_Store
